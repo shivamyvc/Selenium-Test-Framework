@@ -34,11 +34,12 @@ public class ExtentTestListener implements ITestListener {
 		String methodName = result.getMethod().getMethodName();
 		Map<String, String> report = ExcelReportUtils.getReport();
 
-		// Use TestCaseID if present, else fallback to method name
-		String testName = "TestCaseID";
-
-		ExtentTest test = extent.createTest(testName);
+		
+		ExtentTest test = extent.createTest(methodName);
+		
 		ExtentTestManager.setTest(test);
+		
+		
 	}
 
 	@Override
@@ -63,16 +64,19 @@ public class ExtentTestListener implements ITestListener {
 
 	@Override
 	public void onTestFailure(ITestResult result) {
+		
 		ExtentTest test = ExtentTestManager.getTest();
+		Map<String, String> report = ExcelReportUtils.getReport();
 		if (test != null) {
-			test.log(Status.FAIL, "Test Failed: " + result.getThrowable());
+			test.log(Status.FAIL, "Test Failed: " + result.getThrowable()==null?report.get("Error") != null ? report.get("Error") : "Failed": result.getThrowable().getMessage());
+		
+		
 		}
 
-		Map<String, String> report = ExcelReportUtils.getReport();
+		
 		if (report != null) {
 			report.put("Result", "FAIL");
-			report.put("Error", result.getThrowable() != null ? result.getThrowable().getMessage()
-					: report.get("Error") != null ? report.get("Error") : "Failed");
+			report.put("Error", result.getThrowable() == null ? report.get("Error") != null ? report.get("Error") : "Failed": result.getThrowable().getMessage());
 			ExcelReportUtils.writeRow(report);
 			ExcelReportUtils.clear();
 		}

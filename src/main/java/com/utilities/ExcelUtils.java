@@ -21,7 +21,7 @@ public class ExcelUtils {
                 Row row = sheet.getRow(i);
                 if (row == null) continue;
 
-                Cell runCell = row.getCell(colCount - 1);
+                Cell runCell = row.getCell(0);
                 String runFlag = runCell != null ? runCell.getStringCellValue() : "N";
 
                 if (runFlag.equalsIgnoreCase("Y")) {

@@ -1,2 +1,12 @@
-/target/
-/test-output/
+target/
+test-output/
+# Eclipse and Maven ignore
+.classpath
+.project
+.settings/
+reports/
+logs/
+bin/
+*.iml
+.idea/
+.DS_Store

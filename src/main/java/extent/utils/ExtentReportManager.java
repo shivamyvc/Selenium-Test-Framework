@@ -12,7 +12,6 @@ import java.io.FileInputStream;
 
 public class ExtentReportManager {
     private static ExtentReports extent;
-    private static final String CONFIG_PATH = "src/test/resources/config.properties";
 
     public static ExtentReports getInstance() {
         if (extent == null) {

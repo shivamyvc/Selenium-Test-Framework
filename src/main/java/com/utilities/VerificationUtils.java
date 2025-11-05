@@ -15,17 +15,28 @@ public class VerificationUtils {
         this.softAssert = new SoftAssert();
     }
 
-    public void verifyEquals(String actual, String expected, String verificationPointName) {
+    public void verifyEquals(String expected, String actual, String verificationPointName) {
         boolean isPass = actual.equals(expected);
         String resultIcon = isPass ? "✅" : "❌";
-        String actualColor = isPass ? "#d4edda" : "#f8d7da"; // Green or Red background
+        String bgColor = isPass ? "#d4edda" : "#f8d7da"; // light green or light red
+        String borderColor = isPass ? "#c3e6cb" : "#f5c6cb"; // border matching background
+        String textColor = "#155724"; // dark green text
 
-        String htmlLog = "<div style='border:1px solid #ccc; padding:10px; border-radius:5px;'>"
-                + "<b>Verification Point:</b> " + verificationPointName + "<br>"
-                + "<span style='background-color:#e6ffe6; padding:4px 8px; border-radius:4px;'>"
-                + "<b>Expected:</b> " + expected + "</span><br>"
-                + "<span style='background-color:" + actualColor + "; padding:4px 8px; border-radius:4px;'>"
-                + "<b>Actual</b>: " + actual + " " + resultIcon + "</span></div>";
+        String htmlLog = "<div style='border:1px solid " + borderColor + "; "
+                + "background-color:" + bgColor + "; padding:12px; border-radius:8px; "
+                + "font-family:Segoe UI, sans-serif; width: fit-content;'>"
+
+                // Header line
+                + "<div style='font-weight:bold; font-size:14px; margin-bottom:8px;'>"
+                + "Verification Point: <span style='font-weight:normal;'>" + verificationPointName + "</span>"
+                + "</div>"
+
+                // Two-column layout for expected vs actual
+                + "<div style='display:flex; gap:20px; align-items:center;'>"
+                + "  <div><b>Expected:</b> <span style='color:" + textColor + ";'><b>" + expected + "</b></span></div>"
+                + "  <div><b>Actual:</b> <span style='color:" + textColor + ";'><b> " + actual + " </b>" + resultIcon + "</span></div>"
+                + "</div>"
+                + "</div>";
 
         if (isPass) {
             test.log(Status.PASS, htmlLog);
@@ -38,6 +49,7 @@ public class VerificationUtils {
 
         softAssert.assertEquals(actual, expected, verificationPointName);
     }
+
 
     public void verifyTrue(boolean condition, String verificationPointName) {
         String resultIcon = condition ? "✅" : "❌";
