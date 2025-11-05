@@ -1,137 +1,277 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-04-24T10:39:55 IST" name="ParallelExcelDrivenSuite" finished-at="2025-04-24T10:40:18 IST" duration-ms="23147">
+  <suite started-at="2025-11-05T16:09:23 IST" name="Default suite" finished-at="2025-11-05T16:09:40 IST" duration-ms="17148">
     <groups>
     </groups>
-    <test started-at="2025-04-24T10:39:55 IST" name="ExcelDataDrivenTest" finished-at="2025-04-24T10:40:18 IST" duration-ms="23147">
+    <test started-at="2025-11-05T16:09:23 IST" name="Default test" finished-at="2025-11-05T16:09:40 IST" duration-ms="17148">
       <class name="com.test.web.sample.TestUSer3">
-        <test-method is-config="true" signature="initialize()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="initialize" finished-at="2025-04-24T10:39:55 IST" duration-ms="578" status="PASS">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initialize" finished-at="2025-11-05T16:09:23 IST" duration-ms="569" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initialize -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:17 IST" duration-ms="21522" status="PASS">
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:36 IST" duration-ms="12984" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{Expected=Username, Username=Mavi3, TestCaseID=TC002, Run=Y, TestDataID=TD3, URL=https://www.lambdatest.com/selenium-playground/ajax-form-submit-demo, Browser=firefox, Password=1234.0}]]>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:26 IST" duration-ms="3275" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:31 IST" duration-ms="8238" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:34 IST" duration-ms="11104" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:26 IST" duration-ms="3036" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:38 IST" duration-ms="14537" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:26 IST" duration-ms="3016" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:31 IST" duration-ms="8049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:37 IST" duration-ms="13802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="initDriver(org.testng.ITestResult)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:23 IST" name="initDriver" finished-at="2025-11-05T16:09:26 IST" duration-ms="2940" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=TestUSer3.runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:26 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:34 IST" duration-ms="8264" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Redirected to Products page, with noticeable delay, loginUsername=performance_glitch_user, TestCaseID=TC_004, Run=Y, TestType=Positive, ExpectedErrorMessage=, Test Data=Username: performance_glitch_userPassword: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Login with performance_glitch_user credentials, TestDataID=TD_4, Browser=chrome}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:00 IST" duration-ms="4221" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:26 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:29 IST" duration-ms="3048" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{Expected=Mavi4, Username=Mavi4, TestCaseID=TC003, Run=Y, TestDataID=TD4, URL=https://www.lambdatest.com/selenium-playground/auto-healing, Browser=edge, Password=1234.0}]]>
+                <![CDATA[{Status=, Expected=Error: Password is required, loginUsername=standard_user, TestCaseID=TC_006, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Password is required, Test Data=Username: standard_userPassword: (empty), loginPassword=, Actual=, Test Case Description=Username filled, password empty, TestDataID=TD_6, Browser=chrome}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:04 IST" duration-ms="8045" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:26 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:29 IST" duration-ms="2995" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{Expected=Mavi6, Username=Mavi5, TestCaseID=TC004, Run=Y, TestDataID=TD5, URL=https://www.lambdatest.com/selenium-playground/bootstrap-alert-messages-demo, Browser=chrome, Password=1234.0}]]>
+                <![CDATA[{Status=, Expected=Error: Username and password do not match any user in this service, loginUsername=unknown_user, TestCaseID=TC_010, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Username and password do not match any user in this service, Test Data=Username: invalidPassword: invalid, loginPassword=unknownPass, Actual=, Test Case Description=Invalid username and password, TestDataID=TD_10, Browser=chrome}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:03 IST" duration-ms="7485" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:26 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:29 IST" duration-ms="2388" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{Expected=Mavi2, Username=Mavi2, TestCaseID=TC001, Run=Y, TestDataID=TD2, URL=https://www.lambdatest.com/selenium-playground/, Browser=chrome, Password=1234.0}]]>
+                <![CDATA[{Status=, Expected=Error: Username and password do not match any user in this service, loginUsername=standard_user, TestCaseID=TC_009, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Username and password do not match any user in this service, Test Data=Username: standard_userPassword: wrong_pass, loginPassword=unknownPass, Actual=, Test Case Description=Valid username, invalid password, TestDataID=TD_9, Browser=chrome}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:12 IST" duration-ms="16210" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{Expected=Mavi9, Username=Mavi8, TestCaseID=TC007, Run=Y, TestDataID=TD8, URL=https://www.lambdatest.com/selenium-playground/bootstrap-modal-demo, Browser=edge, Password=1234.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:04 IST" duration-ms="8537" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{Expected=Mavi7, Username=Mavi6, TestCaseID=TC005, Run=Y, TestDataID=TD6, URL=https://www.lambdatest.com/selenium-playground/bootstrap-date-picker-demo, Browser=firefox, Password=1234.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:10 IST" duration-ms="14769" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{Expected=Mavi8, Username=Mavi7, TestCaseID=TC006, Run=Y, TestDataID=TD7, URL=https://www.lambdatest.com/selenium-playground/bootstrap-dual-list-box-demo, Browser=edge, Password=1234.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runTest -->
-        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:39:55 IST" name="runTest" data-provider="excelData" finished-at="2025-04-24T10:40:14 IST" duration-ms="18602" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{Expected=123.0, Username=Mavi9, TestCaseID=TC008, Run=Y, TestDataID=TD9, URL=https://www.lambdatest.com/selenium-playground/bootstrap-download-progress-demo, Browser=firefox, Password=1234.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:00 IST" name="tearDown" finished-at="2025-04-24T10:40:06 IST" duration-ms="6427" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:29 IST" name="tearDown" finished-at="2025-11-05T16:09:33 IST" duration-ms="4328" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:03 IST" name="tearDown" finished-at="2025-04-24T10:40:05 IST" duration-ms="2115" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:29 IST" name="tearDown" finished-at="2025-11-05T16:09:30 IST" duration-ms="737" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:04 IST" name="tearDown" finished-at="2025-04-24T10:40:05 IST" duration-ms="1647" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:29 IST" name="tearDown" finished-at="2025-11-05T16:09:30 IST" duration-ms="651" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:04 IST" name="tearDown" finished-at="2025-04-24T10:40:05 IST" duration-ms="898" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:31 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:33 IST" duration-ms="1996" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Error: Username and password do not match any user in this service, loginUsername=unknown_user, TestCaseID=TC_008, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Username and password do not match any user in this service, Test Data=Username: invalid_userPassword: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Invalid username, valid password, TestDataID=TD_8, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:31 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:33 IST" duration-ms="1509" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Redirected to Products page, loginUsername=standard_user, TestCaseID=TC_001, Run=Y, TestType=Positive, ExpectedErrorMessage=, Test Data=Username: standard_userPassword: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Login with valid standard_user credentials, TestDataID=TD_1, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:33 IST" name="tearDown" finished-at="2025-11-05T16:09:35 IST" duration-ms="2447" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:10 IST" name="tearDown" finished-at="2025-04-24T10:40:17 IST" duration-ms="6928" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:33 IST" name="tearDown" finished-at="2025-11-05T16:09:35 IST" duration-ms="2023" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:12 IST" name="tearDown" finished-at="2025-04-24T10:40:17 IST" duration-ms="5496" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:34 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:36 IST" duration-ms="1803" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Error: Sorry, this user has been locked out., loginUsername=locked_out_user, TestCaseID=TC_002, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Sorry, this user has been locked out., Test Data=Username: locked_out_userPassword: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Login with valid locked_out_user credentials, TestDataID=TD_2, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:34 IST" name="tearDown" finished-at="2025-11-05T16:09:35 IST" duration-ms="446" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:14 IST" name="tearDown" finished-at="2025-04-24T10:40:16 IST" duration-ms="1961" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:36 IST" name="tearDown" finished-at="2025-11-05T16:09:40 IST" duration-ms="3481" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@517566b]" started-at="2025-04-24T10:40:17 IST" name="tearDown" finished-at="2025-04-24T10:40:18 IST" duration-ms="1003" status="PASS">
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:36 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:38 IST" duration-ms="2224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Error: Username is required, loginUsername=, TestCaseID=TC_007, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Username is required, Test Data=Username: (empty)Password: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Password filled, username empty, TestDataID=TD_7, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:37 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:39 IST" duration-ms="1800" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Redirected to Products page, images may be broken, loginUsername=problem_user, TestCaseID=TC_003, Run=Y, TestType=Positive, ExpectedErrorMessage=, Test Data=Username: problem_userPassword: secret_sauce, loginPassword=secret_sauce, Actual=, Test Case Description=Login with valid problem_user credentials, TestDataID=TD_3, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method signature="runTest(java.util.HashMap)[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:38 IST" name="runTest" data-provider="excelData" finished-at="2025-11-05T16:09:39 IST" duration-ms="1465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Status=, Expected=Error: Username is required, loginUsername=, TestCaseID=TC_005, Run=Y, TestType=Negative, ExpectedErrorMessage=Epic sadface: Username is required, Test Data=Username: (empty)Password: (empty), loginPassword=, Actual=, Test Case Description=Login attempt with both fields empty, TestDataID=TD_5, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:38 IST" name="tearDown" finished-at="2025-11-05T16:09:40 IST" duration-ms="1293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:39 IST" name="tearDown" finished-at="2025-11-05T16:09:40 IST" duration-ms="893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.test.web.sample.TestUSer3@b1712f3]" started-at="2025-11-05T16:09:39 IST" name="tearDown" finished-at="2025-11-05T16:09:40 IST" duration-ms="533" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.test.web.sample.TestUSer3 -->
-    </test> <!-- ExcelDataDrivenTest -->
-  </suite> <!-- ParallelExcelDrivenSuite -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
